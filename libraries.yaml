@@ -71,7 +71,7 @@
 "d4337fb7-cb7e-498a-8f2e-dca6ce72a8eb":
     Name : "DE Library"
     Description : "C++/C# API for Dragon Engine games"
-    Version : "0.21"
+    Version : "0.22"
     Author : "Jhrino"
     CanBeDisabled : true
     TargetGames : "yakuzalikeadragon;"
