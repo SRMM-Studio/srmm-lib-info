@@ -31,12 +31,12 @@
 "d31e749d-8502-4c93-a9fc-d7d6be3fc147":
     Name : "OELib"
     Description : "C++/C# Scripting API for Yakuza Kiwami"
-    Version : "0.25"
+    Version : "0.26"
     Author : "Jhrino"
     CanBeDisabled : true
     TargetGames : "yakuzakiwami;"
     Source : "https://github.com/Fronkln/OE-Library.NET"
-    Download: "https://github.com/Fronkln/OE-Library.NET/releases/download/v0.25/OELib.YK1L.zip"
+    Download: "https://github.com/Fronkln/OE-Library.NET/releases/download/v0.26/OELib.YK1L.zip"
 
 "c7c5dd3a-076f-4179-b340-d5a9973b91f9":
     Name : "OELib"
